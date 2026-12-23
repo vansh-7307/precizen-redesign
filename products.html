@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Precizen Engineering Pvt. Ltd.</title>
+  <meta name="description" content="Explore precision CNC machined carbon steel, aluminium, stainless steel, plastic, copper alloy, forged, and cast components." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_1777394421.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" data-i18n="nav.products">Products</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" data-i18n="products.bannerTitle">Products</h1>
+        <p class="page-banner__subtitle" data-i18n="products.bannerSubtitle"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter product categories">
+          <button type="button" class="filter-btn is-active" data-product-filter="all" aria-pressed="true" data-i18n="products.filterAll">All Products</button>
+          <button type="button" class="filter-btn" data-product-filter="machined" aria-pressed="false" data-i18n="products.filterMachined">Machined Metals</button>
+          <button type="button" class="filter-btn" data-product-filter="formed" aria-pressed="false" data-i18n="products.filterFormed">Forged &amp; Cast</button>
+          <button type="button" class="filter-btn" data-product-filter="non-metallic" aria-pressed="false" data-i18n="products.filterNonMetallic">Engineering Plastics</button>
+        </div>
+
+        <div class="products-grid" id="products-list-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script src="js/components/gallery.js" defer></script>
+  <script src="js/pages/products.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      window.PRECIZEN.products.renderList('products-list-mount');
+    });
+  </script>
+</body>
+</html>

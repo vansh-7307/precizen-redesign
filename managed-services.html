@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Managed Services | Precizen Engineering Pvt. Ltd.</title>
+  <meta name="description" content="Managed Forging, Casting, Welding & Fabrication, Heat Treatment, and Surface Plating solutions from Precizen Engineering Pvt. Ltd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_17773940732.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li data-i18n="nav.services">Services</li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" data-i18n="nav.managedServices">Managed Services</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" data-i18n="managedServices.bannerTitle">Managed Services</h1>
+        <p class="page-banner__subtitle" data-i18n="managedServices.bannerSubtitle"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="managed-grid" id="managed-services-mount"></div>
+
+        <div class="cta-band mt-10 reveal">
+          <div class="cta-band__text">
+            <h3 data-i18n="cta.title">Looking for a Trusted Contract Manufacturing Partner?</h3>
+            <p data-i18n="cta.text"></p>
+          </div>
+          <div class="cta-band__actions">
+            <a href="contact.html" class="btn btn--primary btn--lg" data-i18n="cta.primary">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const mount = document.getElementById('managed-services-mount');
+      const items = window.PRECIZEN.MANAGED_SERVICES || [];
+      mount.innerHTML = items.map(function (m, i) {
+        return (
+          '<article id="' + m.id + '" class="managed-card reveal reveal-delay-' + ((i % 3) + 1) + '">' +
+          '  <div class="managed-card__media">' +
+          '    <img src="' + m.image + '" alt="" loading="lazy" decoding="async" onerror="window.PRECIZEN.animations.handleImageFallback(this, this.closest(\'article\').querySelector(\'h2\').textContent)" />' +
+          '  </div>' +
+          '  <div class="managed-card__body">' +
+          '    <h2 class="managed-card__title" data-i18n="' + m.titleKey + '"></h2>' +
+          '    <ul class="managed-list" data-i18n-list="' + m.listKey + '"></ul>' +
+          '  </div>' +
+          '</article>'
+        );
+      }).join('');
+      window.PRECIZEN.i18n.apply(mount);
+      window.PRECIZEN.animations.refreshReveals();
+    });
+  </script>
+</body>
+</html>

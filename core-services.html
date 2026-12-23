@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Core Services | Precizen Engineering Pvt. Ltd.</title>
+  <meta name="description" content="CNC Turning, CNC Milling, Sub Assembly, Machined Forging, and Machined Casting services by Precizen Engineering Pvt. Ltd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_17773940731.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li data-i18n="nav.services">Services</li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" data-i18n="nav.coreServices">Core Services</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" data-i18n="coreServices.bannerTitle">Core Services</h1>
+        <p class="page-banner__subtitle" data-i18n="coreServices.bannerSubtitle"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="services-stack" id="core-services-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const mount = document.getElementById('core-services-mount');
+      const items = window.PRECIZEN.CORE_SERVICES || [];
+      mount.innerHTML = items.map(function (s, i) {
+        return (
+          '<article id="' + s.id + '" class="service-feature' + (i % 2 === 1 ? ' service-feature--reverse' : '') + ' reveal">' +
+          '  <div class="service-feature__media">' +
+          '    <img src="' + s.image + '" alt="" loading="lazy" decoding="async" onerror="window.PRECIZEN.animations.handleImageFallback(this, this.closest(\'article\').querySelector(\'h2\').textContent)" />' +
+          '  </div>' +
+          '  <div class="service-feature__body">' +
+          '    <span class="service-feature__num">' + s.num + '</span>' +
+          '    <h2 class="service-feature__title" data-i18n="' + s.titleKey + '"></h2>' +
+          '    <p class="service-feature__text" data-i18n="' + s.descKey + '"></p>' +
+          '    <div><a href="contact.html" class="btn btn--primary btn--sm" data-i18n="coreServices.requestQuote">Request a Quote</a></div>' +
+          '  </div>' +
+          '</article>'
+        );
+      }).join('');
+      window.PRECIZEN.i18n.apply(mount);
+      window.PRECIZEN.animations.refreshReveals();
+    });
+  </script>
+</body>
+</html>

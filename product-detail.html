@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | Precizen Engineering Pvt. Ltd.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_1777394421.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li><a href="products.html" data-i18n="nav.products">Products</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" id="pd-breadcrumb-current">Product</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" id="pd-banner-title">Product Details</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="product-detail-mount"></div>
+
+        <div class="mt-10">
+          <h2 class="section-title mb-6" style="font-size:1.65rem;" data-i18n="products.relatedTitle">Explore Other Product Categories</h2>
+          <div class="products-grid" id="related-products-mount"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script src="js/components/gallery.js" defer></script>
+  <script src="js/pages/products.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      window.PRECIZEN.products.renderDetail();
+    });
+  </script>
+</body>
+</html>

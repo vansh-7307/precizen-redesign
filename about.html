@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Precizen Engineering Pvt. Ltd.</title>
+  <meta name="description" content="Learn about Precizen Engineering Pvt. Ltd., our ISO 9001:2015 certified manufacturing expertise, leadership team, vision, and mission." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_1777384951.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" data-i18n="nav.about">About Us</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" data-i18n="about.bannerTitle">About Us</h1>
+        <p class="page-banner__subtitle" data-i18n="about.bannerSubtitle"></p>
+      </div>
+    </section>
+
+    <!-- Full About Story -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="split-grid">
+          <div class="prose reveal">
+            <span class="eyebrow" data-i18n="about.eyebrow">About Us</span>
+            <h2 class="section-title" data-i18n="about.heading">Trusted Manufacturing Partner</h2>
+            <p data-i18n-html="about.p1"></p>
+            <p data-i18n="about.p2"></p>
+            <p data-i18n="about.p3"></p>
+            <p data-i18n="about.p4"></p>
+            <p data-i18n="about.p5"></p>
+            <p data-i18n="about.p6"></p>
+          </div>
+          <div class="split-media reveal reveal-delay-2">
+            <img src="https://precizeneng.com/assets/public/media/setting/1777445193_about-us.jpeg" alt="Precizen Engineering partnership" loading="lazy" onerror="window.PRECIZEN.animations.handleImageFallback(this, 'Precizen Engineering')" />
+            <div class="split-media__badge" data-i18n="about.badge">ISO 9001:2015 Certified</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="section section--alt bg-grid-pattern">
+      <div class="container">
+        <div class="vm-grid">
+          <article class="vm-card reveal reveal-delay-1">
+            <div class="vm-card__icon">
+              <img src="https://precizeneng.com/assets/public/media/setting/1776621017_vision.svg" alt="" loading="lazy" />
+            </div>
+            <h2 class="vm-card__title" data-i18n="visionMission.visionTitle">Our Vision</h2>
+            <p class="vm-card__text" data-i18n="visionMission.visionText"></p>
+          </article>
+          <article class="vm-card reveal reveal-delay-2">
+            <div class="vm-card__icon">
+              <img src="https://precizeneng.com/assets/public/media/setting/1776621017_mission.svg" alt="" loading="lazy" />
+            </div>
+            <h2 class="vm-card__title" data-i18n="visionMission.missionTitle">Our Mission</h2>
+            <p class="vm-card__text" data-i18n="visionMission.missionText"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Team -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="team.eyebrow">Our Team Members</span>
+          <h2 class="section-title" data-i18n="team.title">Operational Excellence &amp; Leadership</h2>
+        </div>
+        <div class="team-grid" id="about-team-grid"></div>
+      </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="industries.eyebrow">Sectors</span>
+          <h2 class="section-title" data-i18n="industries.title">Industries We Serve</h2>
+          <p class="section-subtitle" data-i18n="industries.subtitle"></p>
+        </div>
+        <div class="industries-grid" id="about-industries-grid"></div>
+      </div>
+    </section>
+
+    <!-- Impact in Numbers -->
+    <section class="section stats-section">
+      <img class="stats-section__map" id="about-world-map" src="https://precizeneng.com/assets/public/img/maps-world.png" alt="" loading="lazy" aria-hidden="true" />
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="stats.eyebrow">Company Impact</span>
+          <h2 class="section-title" data-i18n="stats.title">Our Impact in Numbers</h2>
+          <p class="section-subtitle" data-i18n="stats.subtitle"></p>
+        </div>
+        <div class="stats-grid" id="about-stats-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script src="js/pages/sections.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      window.PRECIZEN.sections.renderTeam('about-team-grid');
+      window.PRECIZEN.sections.renderIndustries('about-industries-grid');
+      window.PRECIZEN.sections.renderStats('about-stats-grid');
+      window.PRECIZEN.sections.renderWorldMapBg('about-world-map');
+      window.PRECIZEN.animations.refreshReveals();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Local server data (enquiries / newsletter submissions)
+/data/
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "name": "precizen-engineering-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent local redesign for Precizen Engineering Pvt. Ltd. (zero runtime dependencies)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

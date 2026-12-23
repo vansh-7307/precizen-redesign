@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manufacturing Facility | Precizen Engineering Pvt. Ltd.</title>
+  <meta name="description" content="Interactive gallery of Precizen Engineering's 13 CNC turning, VMC, wire-cut, grinding, honing, laser marking, blasting, ultrasonic cleaning, and welding machines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+    <section class="page-banner">
+      <img class="page-banner__bg" src="https://precizeneng.com/assets/public/media/banner/banner_1777391973.jpg" alt="" loading="eager" />
+      <div class="page-banner__overlay"></div>
+      <div class="container page-banner__content">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li><a href="infrastructure.html" data-i18n="nav.facility">Facility</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page" data-i18n="nav.manufacturingFacility">Manufacturing Facility</li>
+          </ol>
+        </nav>
+        <h1 class="page-banner__title" data-i18n="gallery.mfgBannerTitle">Manufacturing Facility</h1>
+        <p class="page-banner__subtitle" data-i18n="gallery.mfgBannerSubtitle"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="nav.facility">Facility</span>
+          <h2 class="section-title" data-i18n="gallery.mfgSectionTitle">Machining &amp; Finishing Equipment</h2>
+          <p class="section-subtitle" data-i18n="gallery.mfgSectionSubtitle"></p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter machines by category">
+          <button type="button" class="filter-btn is-active" data-gallery-filter="all" aria-pressed="true" data-i18n="gallery.filterAll">All</button>
+          <button type="button" class="filter-btn" data-gallery-filter="turning" aria-pressed="false" data-i18n="gallery.turnCat">CNC Turning</button>
+          <button type="button" class="filter-btn" data-gallery-filter="vmc" aria-pressed="false" data-i18n="gallery.vmcCat">VMC &amp; Wire Cut</button>
+          <button type="button" class="filter-btn" data-gallery-filter="finishing" aria-pressed="false" data-i18n="gallery.finishingCat">Cutting &amp; Grinding</button>
+          <button type="button" class="filter-btn" data-gallery-filter="special" aria-pressed="false" data-i18n="gallery.specialCat">Finishing &amp; Special</button>
+        </div>
+
+        <div class="gallery-grid" id="machines-gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/site-content.js" defer></script>
+  <script src="js/data/translations.js" defer></script>
+  <script src="js/core/i18n.js" defer></script>
+  <script src="js/components/search.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/core/animations.js" defer></script>
+  <script src="js/components/gallery.js" defer></script>
+  <script src="js/pages/sections.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      window.PRECIZEN.sections.renderEquipmentGallery(
+        'machines-gallery-grid',
+        window.PRECIZEN.MACHINES,
+        {
+          turning: 'gallery.turnCat',
+          vmc: 'gallery.vmcCat',
+          finishing: 'gallery.finishingCat',
+          special: 'gallery.specialCat',
+        },
+        true
+      );
+    });
+  </script>
+</body>
+</html>

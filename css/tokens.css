@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Precizen Engineering Pvt. Ltd. — Design System Tokens
+   Modern Industrial Premium Visual Language
+   Inspired by the live reference brand palette (precizeneng.com)
+   ========================================================================== */
+
+:root {
+  /* ---- Brand & Accent Palette (derived from precizeneng.com) ---- */
+  --color-brand-primary: #0C66BD;       /* Primary Brand Blue */
+  --color-brand-primary-hover: #09529A; /* Darker interactive blue */
+  --color-brand-primary-active: #07417B;
+  --color-brand-light: #E8F2FC;         /* Soft blue tint for badges/highlights */
+  --color-brand-glow: rgba(12, 102, 189, 0.22);
+
+  --color-navy-900: #0D3466;            /* Deep engineering navy (headings) */
+  --color-navy-950: #092447;            /* Ultra-deep navy for overlays/bands */
+  --color-steel-500: #4A5F7A;           /* Muted industrial slate */
+
+  /* ---- Neutrals & Surfaces ---- */
+  --color-surface-header: #1C1C1C;      /* Dark header (live match) */
+  --color-surface-header-scrolled: rgba(20, 22, 26, 0.96);
+  --color-surface-footer: #111111;      /* Dark footer (live match) */
+  --color-surface-footer-deep: #0B0B0B;
+  --color-surface-page: #F7FBFC;        /* Live body base */
+  --color-surface-alt: #F1F6FA;         /* Subtle blue-tinted section band */
+  --color-surface-card: #FFFFFF;
+  --color-surface-muted: #EFF1F2;
+
+  /* ---- Typography Colors ---- */
+  --color-text-primary: #0D3466;        /* Headings */
+  --color-text-body: #2A2929;           /* Body copy (live match) */
+  --color-text-secondary: #525B66;      /* Secondary captions/descriptions */
+  --color-text-muted: #6C7684;          /* Metadata / subtle hints */
+  --color-text-inverse: #FFFFFF;
+  --color-text-inverse-muted: #B8C2CC;
+
+  /* ---- Borders & Dividers ---- */
+  --color-border-subtle: #E2E8F0;
+  --color-border-default: #CBD5E1;
+  --color-border-strong: #94A3B8;
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+
+  /* ---- Semantic Status ---- */
+  --color-success: #0F766E;
+  --color-success-bg: #ECFDF5;
+  --color-warning: #B45309;
+  --color-warning-bg: #FFFBEB;
+  --color-error: #B91C1C;
+  --color-error-bg: #FEF2F2;
+  --color-info: #0C66BD;
+  --color-info-bg: #EFF6FF;
+
+  /* ---- Typography ---- */
+  --font-sans: 'Cabin', 'Noto Sans Devanagari', 'Noto Sans Gujarati', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;                   /* 12px */
+  --text-sm: 0.875rem;                  /* 14px */
+  --text-base: 0.96875rem;              /* 15.5px */
+  --text-md: 1.0625rem;                 /* 17px */
+  --text-lg: 1.1875rem;                 /* 19px */
+  --text-xl: 1.375rem;                  /* 22px */
+  --text-2xl: clamp(1.5rem, 2.2vw, 1.875rem);
+  --text-3xl: clamp(1.875rem, 3vw, 2.5rem);
+  --text-4xl: clamp(2.15rem, 4.2vw, 3.35rem);
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.28;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.72;
+
+  /* ---- Layout & Spacing ---- */
+  --container-max: 1265px;              /* Live reference match */
+  --container-wide: 1400px;
+  --container-pad: clamp(1rem, 3vw, 2rem);
+  --header-height: 76px;
+  --header-height-mobile: 66px;
+  --quick-bar-height: 62px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --section-pad-y: clamp(3.5rem, 6.5vw, 5.5rem);
+
+  /* ---- Border Radii ---- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 9999px;
+
+  /* ---- Elevation / Shadows ---- */
+  --shadow-xs: 0 1px 2px rgba(13, 52, 102, 0.05);
+  --shadow-sm: 0 2px 8px rgba(13, 52, 102, 0.06);
+  --shadow-md: 0 8px 24px rgba(13, 52, 102, 0.09);
+  --shadow-lg: 0 16px 40px rgba(13, 52, 102, 0.13);
+  --shadow-xl: 0 24px 60px rgba(9, 36, 71, 0.2);
+  --shadow-btn-hover: 0 8px 22px rgba(12, 102, 189, 0.34);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 520ms;
+  --duration-carousel: 750ms;
+
+  /* ---- Z-Index Layers ---- */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-quickbar: 40;
+  --z-header: 60;
+  --z-dropdown: 70;
+  --z-drawer: 90;
+  --z-modal: 110;
+  --z-lightbox: 120;
+}
+
+/* Subtle line-height expansion for Devanagari & Gujarati scripts */
+html[lang="hi"],
+html[lang="gu"] {
+  --leading-tight: 1.3;
+  --leading-snug: 1.42;
+  --leading-normal: 1.68;
+  --leading-relaxed: 1.82;
+}
